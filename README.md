@@ -6,8 +6,10 @@ The Web site:
 
 
 The response levels for each Ai's
+
 <img width="292" height="204" alt="response_level" src="https://github.com/user-attachments/assets/32d65e8e-75f4-462f-980a-d29e913e8bd0" />
 
 
 The free Ai's
+
 <img width="287" height="366" alt="Ais" src="https://github.com/user-attachments/assets/e073ac27-b9ca-4afa-aaab-e9436fbceafe" />

@@ -1,2 +1,13 @@
 # Go-Duck-Duck-Ai
 This .bat file redirect you to duck-duck-ai 
+
+
+<img width="1920" height="831" alt="Site" src="https://github.com/user-attachments/assets/f97e9478-c12d-4f7b-bedc-99f55eb848c6" />
+
+
+
+<img width="292" height="204" alt="response_level" src="https://github.com/user-attachments/assets/32d65e8e-75f4-462f-980a-d29e913e8bd0" />
+
+
+
+<img width="287" height="366" alt="Ais" src="https://github.com/user-attachments/assets/e073ac27-b9ca-4afa-aaab-e9436fbceafe" />

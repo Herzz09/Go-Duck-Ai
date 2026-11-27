@@ -13,3 +13,6 @@ The response levels for each Ai's
 The free Ai's
 
 <img width="287" height="366" alt="Ais" src="https://github.com/user-attachments/assets/e073ac27-b9ca-4afa-aaab-e9436fbceafe" />
+
+
+And when the tokens finish. You closed the web page and run again the script Go-duck-ai.bat

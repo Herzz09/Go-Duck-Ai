@@ -1,5 +1,5 @@
-# Go-Duck-Duck-Ai
-This .bat file redirect you to duck-duck-ai 
+# Go-Duck-Ai
+This .bat file redirect you to Duck-Ai 
 
 The Web site:
 <img width="1920" height="831" alt="Site" src="https://github.com/user-attachments/assets/f97e9478-c12d-4f7b-bedc-99f55eb848c6" />
